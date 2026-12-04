@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "generative-social-choice"
+version = "0.1.0"
+description = ""
+authors = ["Aaron Sandoval <aaron.sandoval10@gmail.com>", "Phil Blandfort"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.12"
+openai = "*"
+gurobipy = "*"
+pandas = "*"
+numpy = "*"
+tenacity = "*"
+matplotlib = "*"
+seaborn = "*"
+parameterized = "^0.9.0"
+kiwiutils = "^0.1.1"
+pulp = "^2.9.0"
+jaxtyping = "^0.2.36"
+ipykernel = "^6.29.5"
+scikit-learn = "^1.6.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
